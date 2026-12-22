@@ -1,0 +1,52 @@
+{
+  "products": {
+    "rukola": {
+      "name": "რუკოლა",
+      "price": 6.00,
+      "currency": "€",
+      "unit": "kg"
+    },
+    "salati-furclebi": {
+      "name": "სალათის ფურცლები",
+      "price": 6.00,
+      "currency": "€",
+      "unit": "kg"
+    },
+    "mikromgvali": {
+      "name": "მიკრომწვანილები",
+      "price": 6.00,
+      "currency": "€",
+      "unit": "kg"
+    },
+    "bazilik": {
+      "name": "ბაზილიკი",
+      "price": 5.50,
+      "currency": "€",
+      "unit": "kg"
+    },
+    "koriandr": {
+      "name": "კორიანდრი (ქინძი)",
+      "price": 4.50,
+      "currency": "€",
+      "unit": "kg"
+    },
+    "peterseli": {
+      "name": "ოხრახუში",
+      "price": 3.50,
+      "currency": "€",
+      "unit": "kg"
+    },
+    "tarkhun": {
+      "name": "ტარხუნა",
+      "price": 5.00,
+      "currency": "€",
+      "unit": "kg"
+    },
+    "melissa": {
+      "name": "მელისა",
+      "price": 4.00,
+      "currency": "€",
+      "unit": "kg"
+    }
+  }
+}
